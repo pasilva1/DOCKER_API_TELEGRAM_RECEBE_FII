@@ -1,0 +1,11 @@
+version: "3.9"
+
+services:
+  api_telegram_recebe_fii:
+    build: .
+    container_name: API_TELEGRAM_RECEBE_FII
+    env_file:
+      - .env
+    environment:
+      TZ: America/Recife
+    restart: always
